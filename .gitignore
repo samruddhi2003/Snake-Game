@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.wasm
+*.data
+build/
+dist/
+model.pth
+
